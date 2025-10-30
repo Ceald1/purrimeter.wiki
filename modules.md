@@ -6,3 +6,9 @@ In this directory will be collections of microservices that'll run independently
 
 ## Framework
 There is a custom framework located in the framework directory of this project. This is to simplify creating custom modules and for accessibility. You do NOT need to use the framework for making modules. Currently the 2 available framework supports HTTP servers and querying the Manticore Search database.
+
+## Example Module
+
+```go
+
+```
